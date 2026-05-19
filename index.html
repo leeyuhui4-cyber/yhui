@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Yu Hui Lee, a Biochemistry student at the University of Sheffield. Highlighting academic milestones from GEMS Penang and Concord College, clinical placement at Julia Garnham Centre, and an upcoming industrial placement at QIAGEN Manchester.">
+  <meta name="author" content="Yu Hui Lee">
+  <title>Yu Hui Lee | Biochemistry & Genomics</title>
+  
+  <!-- Leaflet Map CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Header / Navigation -->
+  <header>
+    <div class="nav-container">
+      <div class="logo">
+        <a href="#" class="nav-tab-btn" data-tab="home">Yu Hui <span>Lee</span></a>
+      </div>
+      
+      <div class="controls">
+        <nav aria-label="Main Navigation">
+          <ul class="nav-menu">
+            <li><button class="nav-tab-btn active" data-tab="home">Home</button></li>
+            <li><button class="nav-tab-btn" data-tab="lifetime">Lifetime</button></li>
+            <li><button class="nav-tab-btn" data-tab="interests">Interests & Fun</button></li>
+          </ul>
+        </nav>
+
+        <!-- LinkedIn Profile Link -->
+        <a href="https://www.linkedin.com/in/yuhui-lee-045208293" target="_blank" rel="noopener noreferrer" class="social-nav-link" aria-label="LinkedIn Profile">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+          </svg>
+        </a>
+
+        <!-- Dark/Light Theme Toggle -->
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Switch theme">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Space -->
+  <main>
+    
+    <!-- ================= TAB 1: HOME (ABOUT ME) ================= -->
+    <div id="tab-home" class="tab-content active">
+      <section>
+        <div class="home-layout">
+          <!-- Bio & Details Column -->
+          <div class="home-bio-section">
+            <span class="badge">Biochemistry & Genomics Portfolio</span>
+            <h1 class="home-title font-serif">
+              Hi, I'm <span class="text-accent">Yu Hui Lee</span>
+            </h1>
+            <p class="home-intro-text">
+              I am an 18-year-old Biochemistry student at the <strong>University of Sheffield</strong>. Starting this September, I will be undertaking an industrial placement year at <strong>QIAGEN Manchester</strong>, focused on clinical diagnostics, before returning to complete my final undergraduate year. My aspiration is to work in the field of <strong>clinical genomics</strong>.
+            </p>
+            
+            <!-- Personal Profile Grid -->
+            <div class="profile-details-grid">
+              <div class="profile-detail-card">
+                <div class="detail-label">Age</div>
+                <div class="detail-value">18 Years Old</div>
+              </div>
+              <div class="profile-detail-card">
+                <div class="detail-label">Gender</div>
+                <div class="detail-value">Female</div>
+              </div>
+              <div class="profile-detail-card">
+                <div class="detail-label">Hometown</div>
+                <div class="detail-value">Penang / KL, Malaysia</div>
+              </div>
+              <div class="profile-detail-card">
+                <div class="detail-label">Family</div>
+                <div class="detail-value">Only Child (Family of 3)</div>
+              </div>
+            </div>
+            
+            <p class="text-secondary" style="margin-bottom: 2rem;">
+              Growing up in a close family of three, I have been encouraged to pursue my scientific and technological interests. I have completed a clinical genomics placement at the Julia Garnham Centre, classifying rare disease variants under ACMG guidelines, and look forward to my upcoming industrial training at QIAGEN.
+            </p>
+          </div>
+          
+          <!-- Image Column -->
+          <div class="profile-image-container">
+            <div class="profile-image-wrapper">
+              <img src="portrait.png" alt="Yu Hui Lee - Digital illustration representing a biochemist researcher">
+            </div>
+          </div>
+        </div>
+
+        <!-- Skills Dashboard Section -->
+        <div class="skills-dashboard-section">
+          <h2 class="section-title">Academic & Lab Skills</h2>
+          <div class="skills-dashboard-grid">
+            
+            <!-- Category 1: Wet-Lab Techniques -->
+            <div class="skills-category-card">
+              <h3 class="skills-category-title text-accent">
+                <!-- Lab Icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                  <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/>
+                </svg>
+                Wet-Lab Biochemistry
+              </h3>
+              <div class="skills-list">
+                <div class="skill-item">
+                  <div class="skill-info">
+                    <span class="skill-name">PCR & Gel Electrophoresis</span>
+                    <span class="skill-level-tag">Experienced</span>
+                  </div>
+                  <div class="skill-progress-track">
+                    <div class="skill-progress-bar" style="width: 85%;"></div>
+                  </div>
+                </div>
+                
+                <div class="skill-item">
+                  <div class="skill-info">
+                    <span class="skill-name">Western Blotting & Protein Purification</span>
+                    <span class="skill-level-tag">Experienced</span>
+                  </div>
+                  <div class="skill-progress-track">
+                    <div class="skill-progress-bar" style="width: 80%;"></div>
+                  </div>
+                </div>
+                
+                <div class="skill-item">
+                  <div class="skill-info">
+                    <span class="skill-name">Yeast Genetic Engineering</span>
+                    <span class="skill-level-tag">Experienced</span>
+                  </div>
+                  <div class="skill-progress-track">
+                    <div class="skill-progress-bar" style="width: 75%;"></div>
+                  </div>
+                </div>
+                
+                <div class="skill-item">
+                  <div class="skill-info">
+                    <span class="skill-name">Biological Dissection</span>
+                    <span class="skill-level-tag">Proficient</span>
+                  </div>
+                  <div class="skill-progress-track">
+                    <div class="skill-progress-bar" style="width: 70%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Category 2: Dry-Lab & Computation -->
+            <div class="skills-category-card">
+              <h3 class="skills-category-title text-accent">
+                <!-- Bioinformatics Icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                  <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+                </svg>
+                Bioinformatics & Clinical Genomics
+              </h3>
+              <div class="skills-list">
+                <div class="skill-item">
+                  <div class="skill-info">
+                    <span class="skill-name">Variant Classification & Patient Genomics</span>
+                    <span class="skill-level-tag">Placement Experience</span>
+                  </div>
+                  <div class="skill-progress-track">
+                    <div class="skill-progress-bar" style="width: 85%;"></div>
+                  </div>
+                </div>
+                
+                <div class="skill-item">
+                  <div class="skill-info">
+                    <span class="skill-name">BLAST Sequence Database Queries</span>
+                    <span class="skill-level-tag">Competent</span>
+                  </div>
+                  <div class="skill-progress-track">
+                    <div class="skill-progress-bar" style="width: 65%;"></div>
+                  </div>
+                </div>
+                
+                <div class="skill-item">
+                  <div class="skill-info">
+                    <span class="skill-name">Python Programming</span>
+                    <span class="skill-level-tag">Beginner</span>
+                  </div>
+                  <div class="skill-progress-track">
+                    <div class="skill-progress-bar" style="width: 45%;"></div>
+                  </div>
+                </div>
+                
+                <div class="skill-item">
+                  <div class="skill-info">
+                    <span class="skill-name">R Statistical Analysis</span>
+                    <span class="skill-level-tag">Beginner</span>
+                  </div>
+                  <div class="skill-progress-track">
+                    <div class="skill-progress-bar" style="width: 40%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+
+        <!-- Fun Facts Grid -->
+        <div class="fun-facts-section">
+          <h2 class="section-title">Fun Facts About Me</h2>
+          <div class="fun-facts-grid">
+            <!-- Fact 1 -->
+            <div class="fun-fact-card">
+              <div class="fun-fact-number">01</div>
+              <h3 class="fun-fact-title text-accent">AUG Start Codon</h3>
+              <p class="fun-fact-desc">My favorite DNA triplet is AUG (Methionine) because that's where all protein translation begins.</p>
+            </div>
+            <!-- Fact 2 -->
+            <div class="fun-fact-card">
+              <div class="fun-fact-number">02</div>
+              <h3 class="fun-fact-title text-accent">Peak District Hikes</h3>
+              <p class="fun-fact-desc">Living in Sheffield, I love spending weekends hiking the beautiful trails of the Peak District.</p>
+            </div>
+            <!-- Fact 3 -->
+            <div class="fun-fact-card">
+              <div class="fun-fact-number">03</div>
+              <h3 class="fun-fact-title text-accent">Bio-Coffee Rule</h3>
+              <p class="fun-fact-desc">I firmly believe that scientific laboratory progress is directly proportional to morning coffee intake.</p>
+            </div>
+            <!-- Fact 4 -->
+            <div class="fun-fact-card">
+              <div class="fun-fact-number">04</div>
+              <h3 class="fun-fact-title text-accent">Mahjong Strategist</h3>
+              <p class="fun-fact-desc">I apply the same logical deduction to weekend Mahjong tile configurations as I do to genomic variant scoring.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Inline Contact Form Section -->
+        <div class="contact-section-home">
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="contact-layout-grid">
+            <div class="contact-info">
+              <p style="margin-bottom: 2rem;">
+                Whether you want to discuss biochemistry coursework, molecular diagnostics, bioinformatics code, or scientific placements, feel free to drop me a line!
+              </p>
+              
+              <div class="contact-details-list">
+                <div class="contact-card-item">
+                  <div class="contact-card-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                      <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                    </svg>
+                  </div>
+                  <div class="contact-card-info">
+                    <span class="contact-card-label">Email</span>
+                    <span class="contact-card-value"><a href="mailto:leeyuhui4@gmail.com">leeyuhui4@gmail.com</a></span>
+                  </div>
+                </div>
+                
+                <div class="contact-card-item">
+                  <div class="contact-card-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                      <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                    </svg>
+                  </div>
+                  <div class="contact-card-info">
+                    <span class="contact-card-label">Current Residence</span>
+                    <span class="contact-card-value">Sheffield, South Yorkshire, UK</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="contact-form-widget">
+              <form id="contact-form" novalidate>
+                <div class="form-field">
+                  <label for="form-name">Name</label>
+                  <input type="text" id="form-name" class="form-input" placeholder="Your Name" required>
+                </div>
+                <div class="form-field">
+                  <label for="form-email">Email</label>
+                  <input type="email" id="form-email" class="form-input" placeholder="your.email@example.com" required>
+                </div>
+                <div class="form-field">
+                  <label for="form-msg">Message</label>
+                  <textarea id="form-msg" class="form-input" placeholder="Write your message here..." required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Send Message</button>
+                <div id="form-status" class="form-alert" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= TAB 2: LIFETIME (HISTORY) ================= -->
+    <div id="tab-lifetime" class="tab-content">
+      <section>
+        <h2 class="section-title">My Lifetime</h2>
+        
+        <div class="lifetime-grid">
+          <!-- Timeline History -->
+          <div>
+            <h3 class="places-title" style="margin-bottom: 2rem;">Education & Milestones</h3>
+            <div class="timeline-card-list">
+              <!-- Timeline Item 0: Final Year Future -->
+              <div class="timeline-item-modern">
+                <div class="timeline-indicator" aria-hidden="true"></div>
+                <div class="timeline-date-modern">SEPT 2027 - JUNE 2028 (FUTURE PLAN)</div>
+                <h4 class="timeline-title-modern">Final Year BSc Biochemistry</h4>
+                <div class="timeline-subtitle-modern">University of Sheffield, United Kingdom</div>
+                <p class="timeline-desc-modern">
+                  Returning to Sheffield to complete final year advanced molecular coursework, draft an independent research project dissertation, and graduate.
+                </p>
+              </div>
+
+              <!-- Timeline Item 1: Qiagen Placement Future -->
+              <div class="timeline-item-modern">
+                <div class="timeline-indicator" aria-hidden="true" style="border-color: #10b981;"></div>
+                <div class="timeline-date-modern" style="color: #10b981;">SEPT 2026 - SEPT 2027 (UPCOMING)</div>
+                <h4 class="timeline-title-modern">Industrial Placement Student</h4>
+                <div class="timeline-subtitle-modern">QIAGEN, Manchester, United Kingdom</div>
+                <p class="timeline-desc-modern">
+                  Secured a full-year biotechnology industry placement at QIAGEN's Manchester facility. Gaining hands-on laboratory experience with molecular oncology companion diagnostics, assay verification, and clinical design workflows.
+                </p>
+              </div>
+
+              <!-- Timeline Item 2: Sheffield Years 1 & 2 -->
+              <div class="timeline-item-modern">
+                <div class="timeline-indicator" aria-hidden="true"></div>
+                <div class="timeline-date-modern">SEPT 2025 - JUNE 2026</div>
+                <h4 class="timeline-title-modern">BSc Biochemistry (Years 1 & 2)</h4>
+                <div class="timeline-subtitle-modern">University of Sheffield, United Kingdom</div>
+                <p class="timeline-desc-modern">
+                  Focusing on core biochemistry and lab techniques (PCR, Gel Electrophoresis, Western Blotting, Protein Purification, Yeast Genetic Engineering, and Dissection). Completed a clinical variant classification placement at the Julia Garnham Centre in partnership with Sheffield Children's Hospital.
+                </p>
+              </div>
+              
+              <!-- Timeline Item 3: A-Level Concord College -->
+              <div class="timeline-item-modern">
+                <div class="timeline-indicator" aria-hidden="true"></div>
+                <div class="timeline-date-modern">2024 - 2025</div>
+                <h4 class="timeline-title-modern">A-Levels (Biology, Chemistry, Physics, EPQ)</h4>
+                <div class="timeline-subtitle-modern">Concord College, Shropshire, United Kingdom</div>
+                <p class="timeline-desc-modern">
+                  Achieved <strong>4 A*s</strong>. Completed an Extended Project Qualification (EPQ) examining: <em>"Can plant growth-promoting bacteria (PGPB) help achieve sustainable agriculture?"</em>
+                </p>
+              </div>
+
+              <!-- Timeline Item 4: IGCSE Penang -->
+              <div class="timeline-item-modern">
+                <div class="timeline-indicator" aria-hidden="true"></div>
+                <div class="timeline-date-modern">2022 - 2024</div>
+                <h4 class="timeline-title-modern">IGCSE Secondary Education</h4>
+                <div class="timeline-subtitle-modern">GEMS International School (now BXCL), Penang, Malaysia</div>
+                <p class="timeline-desc-modern">
+                  Graduated with honors, achieving <strong>7 A*s and 2 A's</strong> across sciences and humanities modules.
+                </p>
+              </div>
+            </div>
+
+            <!-- Achievements (Academic Excellence Focus) -->
+            <div class="achievements-timeline-block">
+              <h3 class="places-title" style="margin-bottom: 1.5rem;">Academic Excellence</h3>
+              <ul class="timeline-card-list">
+                
+                <div class="timeline-item-modern" style="margin-bottom: 1.5rem;">
+                  <div class="timeline-indicator" style="border-color: #f59e0b;" aria-hidden="true"></div>
+                  <div class="timeline-date-modern" style="color: #f59e0b;">CLINICAL PLACEMENT</div>
+                  <h4 class="timeline-title-modern" style="font-size: 1.1rem;">Genomic Variant Classifier | Julia Garnham Centre</h4>
+                  <p class="timeline-desc-modern">Assisted Sheffield Children's Hospital clinical genetics teams by analyzing patient genomic sequences. Utilized the ACMG/AMP variant interpretation guidelines to classify genetic mutations.</p>
+                </div>
+
+                <div class="timeline-item-modern" style="margin-bottom: 1.5rem;">
+                  <div class="timeline-indicator" style="border-color: #f59e0b;" aria-hidden="true"></div>
+                  <div class="timeline-date-modern" style="color: #f59e0b;">A-LEVELS CREDENTIALS</div>
+                  <h4 class="timeline-title-modern" style="font-size: 1.1rem;">4 A*s in Advanced Science & Research</h4>
+                  <p class="timeline-desc-modern">Achieved the highest possible grade tier in Biology, Chemistry, Physics, and the Extended Project Qualification (EPQ) at Concord College.</p>
+                </div>
+                
+                <div class="timeline-item-modern">
+                  <div class="timeline-indicator" style="border-color: #f59e0b;" aria-hidden="true"></div>
+                  <div class="timeline-date-modern" style="color: #f59e0b;">IGCSE HONORS</div>
+                  <h4 class="timeline-title-modern" style="font-size: 1.1rem;">7 A*s & 2 A's in Penang, Malaysia</h4>
+                  <p class="timeline-desc-modern">Awarded for high-level high school coursework and examination performance at GEMS International School.</p>
+                </div>
+              </ul>
+            </div>
+          </div>
+          
+          <!-- Places Traveled / Interactive Map -->
+          <div>
+            <h3 class="places-title">Interactive Travel Map</h3>
+            <p class="text-secondary" style="margin-bottom: 1.5rem; font-size: 0.95rem;">
+              My family of three loves exploring the world. Hover or click on the markers on the map below to explore some of the different countries and regions we have traveled to!
+            </p>
+            
+            <!-- Map Container -->
+            <div id="travel-map" aria-label="Interactive world map showing travel destinations"></div>
+            
+            <h3 class="places-title" style="margin-top: 2rem;">Places I've Been To</h3>
+            <div class="places-grid">
+              <!-- Place 1 -->
+              <div class="place-card">
+                <div class="place-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                  </svg>
+                </div>
+                <div class="place-info">
+                  <span class="place-name">Penang & Kuala Lumpur, Malaysia</span>
+                  <span class="place-context">Hometown & Travels</span>
+                  <p class="place-desc">My childhood roots. Exploring the historic food streets of Penang and the towering skyline of Kuala Lumpur.</p>
+                </div>
+              </div>
+              
+              <!-- Place 2 -->
+              <div class="place-card">
+                <div class="place-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                  </svg>
+                </div>
+                <div class="place-info">
+                  <span class="place-name">Shropshire & London, United Kingdom</span>
+                  <span class="place-context">A-Levels & Academic Travels</span>
+                  <p class="place-desc">Living in England for Sixth Form and university, touring museums, parks, and historical monuments.</p>
+                </div>
+              </div>
+
+              <!-- Place 3 -->
+              <div class="place-card">
+                <div class="place-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                  </svg>
+                </div>
+                <div class="place-info">
+                  <span class="place-name">East Asia (Japan, Korea, Taiwan, Hong Kong, China)</span>
+                  <span class="place-context">Family Journeys</span>
+                  <p class="place-desc">Traveled extensively with my parents, exploring temples in Kyoto, markets in Taipei, and mountains in China.</p>
+                </div>
+              </div>
+
+              <!-- Place 4 -->
+              <div class="place-card">
+                <div class="place-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                  </svg>
+                </div>
+                <div class="place-info">
+                  <span class="place-name">Southeast Asia & Turkey (Thailand, Vietnam, Indonesia, Philippines, Istanbul)</span>
+                  <span class="place-context">Cultural & Coastal Trips</span>
+                  <p class="place-desc">From the ancient architecture of Istanbul to the islands of the Philippines and cultural sites of Vietnam.</p>
+                </div>
+              </div>
+
+              <!-- Place 5 -->
+              <div class="place-card">
+                <div class="place-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                  </svg>
+                </div>
+                <div class="place-info">
+                  <span class="place-name">New Zealand</span>
+                  <span class="place-context">Family Holiday</span>
+                  <p class="place-desc">Traveled through both the North and South islands, experiencing glaciers, thermal springs, and stunning alpine lakes.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= TAB 3: INTERESTS & FUN ================= -->
+    <div id="tab-interests" class="tab-content">
+      <section>
+        <div class="interests-layout">
+          <!-- Hobbies Column -->
+          <div>
+            <h2 class="section-title">My Interests</h2>
+            <div class="hobbies-vertical-list">
+              <!-- Hobby 1: Web Coding -->
+              <div class="hobby-card-modern">
+                <div class="hobby-icon-modern">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/>
+                  </svg>
+                </div>
+                <div class="hobby-info-modern">
+                  <h3 class="hobby-title-modern">Web Coding</h3>
+                  <p class="hobby-desc-modern">A new, exciting hobby. Learning how to script front-end applications, construct interactive tools, and combine code logic with layout design.</p>
+                </div>
+              </div>
+              
+              <!-- Hobby 2: Mahjong & Table Tennis -->
+              <div class="hobby-card-modern">
+                <div class="hobby-icon-modern">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/>
+                  </svg>
+                </div>
+                <div class="hobby-info-modern">
+                  <h3 class="hobby-title-modern">Mahjong & Table Tennis</h3>
+                  <p class="hobby-desc-modern">Enjoying fast-paced table tennis matches and playing strategic rounds of Mahjong on weekends with family and friends.</p>
+                </div>
+              </div>
+              
+              <!-- Hobby 3: Singing & Park Walks -->
+              <div class="hobby-card-modern">
+                <div class="hobby-icon-modern">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
+                  </svg>
+                </div>
+                <div class="hobby-info-modern">
+                  <h3 class="hobby-title-modern">Singing & Social Walks</h3>
+                  <p class="hobby-desc-modern">Singing in my spare time and walking around Sheffield's parks with friends to catch up and unwind after long lab days.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Interactive Widget Column -->
+          <div>
+            <h2 class="section-title">Something Fun</h2>
+            <div class="widget-card">
+              <!-- Sub-tab headers -->
+              <div class="widget-header-tab-bar">
+                <button class="widget-nav-btn active" data-target="panel-codon">Codon Translator</button>
+                <button class="widget-nav-btn" data-target="panel-acmg">ACMG Variant Classifier</button>
+              </div>
+
+              <!-- Panel 1: Codon Translator -->
+              <div id="panel-codon" class="widget-panel active">
+                <div class="widget-title-block">
+                  <span class="widget-tag">Bioinformatics Tool</span>
+                  <h3 class="widget-title">DNA Codon Translator</h3>
+                </div>
+                <p class="widget-desc">
+                  DNA transcription and translation are fundamental concepts in biochemistry. Type in a DNA sequence below (A, T, C, G) to transcribe and translate it into a peptide chain of amino acids in real-time.
+                </p>
+                
+                <div class="translator-input-group">
+                  <div class="translator-label">
+                    <span>Enter DNA Sequence:</span>
+                    <span class="char-counter"><span id="char-count">0</span> bp</span>
+                  </div>
+                  <textarea id="translator-input" class="translator-textarea" placeholder="Type here (e.g. ATGGCGTAC...)"></textarea>
+                </div>
+                
+                <div class="translator-actions">
+                  <button id="preset-gfp" class="preset-btn">Green Fluorescent Protein (GFP) segment</button>
+                  <button id="preset-insulin" class="preset-btn">Insulin Fragment</button>
+                  <button id="clear-translator" class="preset-btn" style="margin-left: auto; border-color: rgba(239, 68, 68, 0.3); color: #ef4444;">Clear</button>
+                </div>
+                
+                <div class="translation-result-box">
+                  <div class="result-label">Peptide Chain (Amino Acids)</div>
+                  <div id="translator-output" class="result-output">
+                    <span class="text-muted">Enter a DNA nucleotide sequence above (e.g., ATGGCGTAC) to see the translated protein peptide chain in real-time.</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Panel 2: ACMG Pathogenicity Calculator -->
+              <div id="panel-acmg" class="widget-panel">
+                <div class="widget-title-block">
+                  <span class="widget-tag">Clinical Genomics</span>
+                  <h3 class="widget-title">Variant ACMG Classifier</h3>
+                </div>
+                <p class="widget-desc">
+                  Classifying DNA variants is key to rare disease diagnostics. Check the clinical genomic evidence codes below (ACMG/AMP guidelines) to estimate variant pathogenicity in real-time.
+                </p>
+
+                <div class="acmg-grid">
+                  <!-- Pathogenic Criteria -->
+                  <div>
+                    <h4 class="acmg-box-header" style="color: var(--text-red);">Pathogenic Criteria</h4>
+                    <div class="acmg-list-group">
+                      <label class="acmg-check-label">
+                        <input type="checkbox" id="pvs1" class="acmg-checkbox">
+                        <span><strong>PVS1</strong>: Null variant in a gene where loss-of-function is a known disease mechanism.</span>
+                      </label>
+                      <label class="acmg-check-label">
+                        <input type="checkbox" id="ps1" class="acmg-checkbox">
+                        <span><strong>PS1</strong>: Same amino acid change as a previously established pathogenic variant.</span>
+                      </label>
+                      <label class="acmg-check-label">
+                        <input type="checkbox" id="ps3" class="acmg-checkbox">
+                        <span><strong>PS3</strong>: Well-established in vitro or in vivo functional studies showing a deleterious effect.</span>
+                      </label>
+                      <label class="acmg-check-label">
+                        <input type="checkbox" id="pm2" class="acmg-checkbox">
+                        <span><strong>PM2</strong>: Extremely low or absent frequency in control population databases (gnomAD).</span>
+                      </label>
+                      <label class="acmg-check-label">
+                        <input type="checkbox" id="pp3" class="acmg-checkbox">
+                        <span><strong>PP3</strong>: Multiple in silico tools support a deleterious effect on the gene/protein.</span>
+                      </label>
+                    </div>
+                  </div>
+
+                  <!-- Benign Criteria -->
+                  <div>
+                    <h4 class="acmg-box-header" style="color: var(--text-green);">Benign Criteria</h4>
+                    <div class="acmg-list-group">
+                      <label class="acmg-check-label">
+                        <input type="checkbox" id="ba1" class="acmg-checkbox">
+                        <span><strong>BA1</strong>: Allele frequency is >5% in control population databases (highly common).</span>
+                      </label>
+                      <label class="acmg-check-label">
+                        <input type="checkbox" id="bs1" class="acmg-checkbox">
+                        <span><strong>BS1</strong>: Allele frequency is greater than expected for clinical disease penetrance.</span>
+                      </label>
+                      <label class="acmg-check-label">
+                        <input type="checkbox" id="bp4" class="acmg-checkbox">
+                        <span><strong>BP4</strong>: Multiple computational lines of evidence suggest no impact on gene/protein.</span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Pathogenicity Output -->
+                <div class="acmg-result-card">
+                  <span class="acmg-result-title">Classification Verdict</span>
+                  <div>
+                    <span id="acmg-verdict" class="acmg-verdict-banner vus">Variant of Uncertain Significance (VUS)</span>
+                  </div>
+                  <div id="acmg-rules" class="acmg-rules-triggered">Select criteria above to trigger scoring.</div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-logo">
+        Yu Hui <span class="text-accent">Lee</span>
+      </div>
+      <div class="footer-text">
+        &copy; 2026 Yu Hui Lee. Built with passion for science.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Leaflet Map JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
